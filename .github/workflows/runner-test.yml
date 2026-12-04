@@ -1,0 +1,12 @@
+name: runner-test
+on: workflow_dispatch
+
+env:
+  UE_ROOT: C:\UE5Source
+
+jobs:
+  check:
+    runs-on: [self-hosted, windows, ue5]
+    steps:
+      - run: hostname
+      - run: Test-Path "$env:UE_ROOT\Engine\Build\BatchFiles\RunUAT.bat"

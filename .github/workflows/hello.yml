@@ -1,0 +1,12 @@
+name: hello-ci
+on: [push, pull_request]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - run: echo "Kinstead CI start"
+      - run: ls -la
